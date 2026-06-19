@@ -1,0 +1,16 @@
+.app {
+  border: 5px solid brown;
+  padding: 15px;
+}
+
+.main {
+  border: 5px solid rgb(85, 165, 42);
+  padding: 15px;
+
+}
+
+.algo {
+  border: 5px solid rgb(42, 61, 165);
+  padding: 15px;
+
+}
